@@ -8,3 +8,4 @@ export const SUGGESTED_PROMPTS = [
   "How do I find scholarships I actually qualify for?",
   "What is FAFSA and why do I need it?",
 ];
+// adjust
