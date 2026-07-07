@@ -201,3 +201,4 @@ async function getAIReply(conversation: { role: string; content: string }[]): Pr
   const data = await res.json();
   return data.choices?.[0]?.message?.content || "I'm not sure, but I can help you find out!";
 }
+// not sure why
